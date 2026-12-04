@@ -1,0 +1,22 @@
+pseudoclass: it  is a sepacial keyword added to css selector to define a special state of an html element in simple words , it allows us to apply css when an element is in a particular condition.
+eg: hover, active, visited ,checked etc.
+syntax - selector:pseudo-class{
+property:value;
+}
+
+box shadow - syntax-box-shadow: horizontal-offset vertical-offset blur-radius color
+key frames - it is a css rule used to define different stages of an element it tells the browser how an element should change from the begining to the end
+
+syntax: @keyframes function-name{
+  0%{
+     property: value;
+  }
+  100%{
+     property: value;
+  }
+}
+
+------------------Git and Github-------------------------
+
+Git - it is a version control system
+    - version control means 
